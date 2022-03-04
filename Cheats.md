@@ -1,6 +1,6 @@
 # Cheats
 
-## PS2
+## PS2 & GC
 |Code|description|
 |---|---|
 |PILOT|TODO|
