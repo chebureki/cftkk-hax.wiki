@@ -5,4 +5,5 @@ these are hand-coded cheat codes, note that they might not work for your specifi
 |Name|Description|Code|
 |---|---|---|
 |no hit(infinite health)|character won't register any hits|040AA0CC 4E800020|
-|infinite jump|duh|040A79DC 38600001 040A79E0 4E800020|
+|infinite jump|Some abilities are bugged|040A79DC 38600001 040A79E0 4E800020|
+|infinite jump(finite air time)|but all abilities work|040ABB84 38600001|
